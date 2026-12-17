@@ -4,18 +4,16 @@
 
 <br />
 
+<div align="center">
+  <img src="./about.svg" alt="about.sh" width="100%" />
+</div>
+
+<br />
+
 <img src="./h-focus.svg" alt="focus" width="100%" />
 
 Cybersecurity student learning defense by breaking things in a lab first.  
 Mostly doing **SOC triage**, **networking & Windows AD**, and **reverse engineering**—building **DISASM Security** on the side.
-
-```text
-name      Pratyush Thakur
-handle    pr9tyush
-role      SOC Analyst / Reverse Engineer
-building  DISASM Security
-focus     SOC, networking, Windows AD, RE
-```
 
 <br />
 
@@ -77,17 +75,3 @@ ship small. ship often.
   <img src="https://github-readme-stats.vercel.app/api?username=pr9tyush&show_icons=true&hide_border=true&bg_color=050505&title_color=ff2e44&icon_color=ff2e44&text_color=d4d4d4" height="150" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pr9tyush&layout=compact&hide_border=true&bg_color=050505&title_color=ff2e44&text_color=d4d4d4" height="150" />
 </div>
-<!--
-**Pr9tyush/Pr9tyush** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
