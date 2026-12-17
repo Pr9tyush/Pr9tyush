@@ -4,6 +4,8 @@
 
 <br />
 
+<img src="./h-about.svg" alt="about" width="100%" />
+
 <div align="center">
   <img src="./about.svg" alt="about.sh" width="100%" />
 </div>
