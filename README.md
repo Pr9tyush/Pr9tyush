@@ -71,9 +71,8 @@ ship small. ship often.
 
 <br />
 
-<img src="./h-stats.svg" alt="stats" width="100%" />
+<br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pr9tyush&show_icons=true&hide_border=true&bg_color=050505&title_color=ff2e44&icon_color=ff2e44&text_color=d4d4d4" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pr9tyush&layout=compact&hide_border=true&bg_color=050505&title_color=ff2e44&text_color=d4d4d4" height="150" />
+  <img src="./footer.svg" alt="EOF" width="100%" />
 </div>
