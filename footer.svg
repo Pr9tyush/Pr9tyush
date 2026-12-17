@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 84" width="100%" height="100%">
+  <defs>
+    <linearGradient id="foot-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090203" />
+      <stop offset="100%" stop-color="#020001" />
+    </linearGradient>
+
+    <linearGradient id="red-rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2e44" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="#ff2e44" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#ff2e44" stop-opacity="0.05" />
+    </linearGradient>
+
+    <filter id="beacon-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .eof-label {
+        fill: #d4d4d4;
+        font-size: 11.5px;
+        letter-spacing: 1.4px;
+      }
+      .accent {
+        fill: #ff3b4e;
+      }
+      .pulse-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ringExpand 2.2s ease-out infinite;
+      }
+      .core-dot {
+        animation: dotBeat 2.2s ease-in-out infinite;
+      }
+      .cursor-blink {
+        fill: #ff2e44;
+        animation: blink 1s step-end infinite;
+      }
+
+      @keyframes ringExpand {
+        0%   { transform: scale(0.5); opacity: 0.9; }
+        100% { transform: scale(2.4); opacity: 0; }
+      }
+
+      @keyframes dotBeat {
+        0%, 100% { opacity: 0.65; }
+        50%      { opacity: 1; }
+      }
+
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50%      { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="1" y="1" width="818" height="82" rx="8" fill="url(#foot-bg)" stroke="#7f1d1d" stroke-opacity="0.45" stroke-width="1" />
+
+  
+  <line x1="28" y1="22" x2="792" y2="22" stroke="url(#red-rule)" stroke-width="1" />
+
+  
+  <g transform="translate(46, 54)">
+    <circle cx="0" cy="0" r="5" fill="none" stroke="#ff2e44" stroke-width="1.2" class="pulse-ring" />
+    <circle cx="0" cy="0" r="3.2" fill="#ff3b4e" filter="url(#beacon-glow)" class="core-dot" />
+  </g>
+
+  
+  <text x="66" y="58" class="mono eof-label">
+    <tspan class="accent">EOF</tspan>
+    <tspan fill="#525252"> // </tspan>
+    <tspan>lab stays up · noise stays out</tspan>
+  </text>
+
+  
+  <rect x="332" y="46" width="7" height="14" class="cursor-blink" />
+
+  
+  <text x="792" y="58" text-anchor="end" class="mono eof-label" fill="#737373">
+    <tspan class="accent">pr9tyush</tspan> · DISASM
+  </text>
+</svg>
